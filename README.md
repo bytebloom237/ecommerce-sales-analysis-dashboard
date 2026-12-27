@@ -32,3 +32,5 @@ This project focuses on analyzing e-commerce sales data using Microsoft Power BI
 
 ## Purpose
 This project was created as part of my learning journey in Data Analytics and Power BI.
+## Dashboard Preview
+![E-Commerce Sales Dashboard](Screenshot%202026-12-26%20231218.png)
